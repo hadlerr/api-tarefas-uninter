@@ -39,4 +39,26 @@ Bash
 mvn spring-boot:run
 A API estará disponível em: http://localhost:8080/tarefas
 ```
+## 🔐 Configuração de Segurança (Database)
+
+Por questões de segurança e boas práticas, o arquivo de configuração real (`application.properties`) contendo as credenciais do banco de dados **não foi versionado** neste repositório.
+
+Para executar o projeto localmente, siga estes passos:
+
+1.  Navegue até a pasta `src/main/resources`.
+2.  Localize o arquivo **`application.properties.example`**.
+3.  Faça uma cópia deste arquivo e renomeie para **`application.properties`**.
+4.  Abra o novo arquivo e configure suas credenciais do MySQL:
+
+```properties
+# Exemplo de configuração
+spring.datasource.url=jdbc:mysql://localhost:3306/tarefas_db
+spring.datasource.username=seu_usuario_mysql (geralmente root)
+spring.datasource.password=SUA_SENHA_AQUI
+```
+Nota: O arquivo application.properties já está configurado no .gitignore para garantir que suas credenciais locais nunca sejam enviadas acidentalmente para o GitHub.
+
+
 Desenvolvido por Hadler Souza 🎓
+
+
